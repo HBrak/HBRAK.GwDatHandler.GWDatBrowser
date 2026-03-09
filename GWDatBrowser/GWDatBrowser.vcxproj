@@ -25,16 +25,16 @@
     <UseOfMfc>Static</UseOfMfc>
     <CharacterSet>Unicode</CharacterSet>
     <WholeProgramOptimization>true</WholeProgramOptimization>
-    <PlatformToolset>v120</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseOfMfc>Static</UseOfMfc>
     <CharacterSet>Unicode</CharacterSet>
-    <PlatformToolset>v120</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='Template|Win32'">
-    <PlatformToolset>v120</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
   <ImportGroup Label="ExtensionSettings">
@@ -126,54 +126,10 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="AtexAsm.cpp" />
-    <ClCompile Include="AtexReader.cpp" />
-    <ClCompile Include="CxStatic.cpp" />
-    <ClCompile Include="GWDatBrowser.cpp" />
-    <ClCompile Include="GWDatBrowserDlg.cpp" />
-    <ClCompile Include="GWUnpacker.cpp" />
-    <ClCompile Include="ImagePreviewStatic.cpp" />
-    <ClCompile Include="NiceSlider.cpp" />
-    <ClCompile Include="PPDumpCtrl.cpp" />
-    <ClCompile Include="PPNumEdit.cpp" />
-    <ClCompile Include="PreviewDlg.cpp" />
-    <ClCompile Include="stdafx.cpp">
-      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
-      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
-    </ClCompile>
     <ClCompile Include="xentax.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="AtexAsm.h" />
-    <ClInclude Include="AtexReader.h" />
-    <ClInclude Include="bass.h" />
-    <ClInclude Include="CxStatic.h" />
-    <ClInclude Include="GWDatBrowser.h" />
-    <ClInclude Include="GWDatBrowserDlg.h" />
-    <ClInclude Include="GWUnpacker.h" />
-    <ClInclude Include="ImagePreviewStatic.h" />
-    <ClInclude Include="memdc.h" />
-    <ClInclude Include="NiceSlider.h" />
-    <ClInclude Include="PPDumpCtrl.h" />
-    <ClInclude Include="PPNumEdit.h" />
-    <ClInclude Include="PreviewDlg.h" />
-    <ClInclude Include="Resource.h" />
-    <ClInclude Include="stdafx.h" />
     <ClInclude Include="xentax.h" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="res\GWDatBrowser.ico" />
-    <None Include="res\GWDatBrowser.rc2" />
-    <None Include="ReadMe.txt" />
-  </ItemGroup>
-  <ItemGroup>
-    <ResourceCompile Include="GWDatBrowser.rc" />
-  </ItemGroup>
-  <ItemGroup>
-    <ProjectReference Include="..\ResizableLib\ResizableLib.vcxproj">
-      <Project>{0f41fe31-4c5a-4a6e-9511-f66413fdfccf}</Project>
-      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
-    </ProjectReference>
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
